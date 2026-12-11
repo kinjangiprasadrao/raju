@@ -1,0 +1,8 @@
+{
+  "name": "GAMEVERSE",
+  "description": "One Platform. Multiple Games. Endless Fun. Full-stack competitive gaming hub with 10 playable games, real-time multiplayer rooms, leaderboards, achievements, and community features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
